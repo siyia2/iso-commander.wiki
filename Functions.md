@@ -2,7 +2,7 @@
 
 2. Unmounts ISOS based on a list  of `/mnt`.
 
-3. The same as 2. but faster without a list and more aggressively multi-threaded, if you just want to unmount everything fast, use this instead of 2.
+3. The same as 2. but faster does not use a list and is more aggressively multi-threaded, if you just want to unmount everything fast, use this instead of 2.
 
 4. Conversion tools menu, divided between `bin2iso` and `mdf2iso`.
 
