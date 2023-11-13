@@ -1,0 +1,1 @@
+* Cannot input directory path for search with spaces directly, this is a limitation of the readline function, a workaround is, to search the directory above the one that contains the spaces in its name, the traverse function will pickup all files with spaces or not just fine.
