@@ -1,4 +1,4 @@
-1. Lists cache file and mounts the select range of numbers or individual numbers, if the list cache does not correspond to the disk drive or path update cache from menu.
+1. Lists cache file and mounts the select range of numbers or individual numbers, if the list cache does not correspond to the disk drive or path, update cache from menu.
 
 2. Unmounts ISOS based on a list  of `/mnt`.
 
