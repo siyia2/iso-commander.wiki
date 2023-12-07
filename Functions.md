@@ -6,6 +6,6 @@
 
 4. Updates cache, cache file has a max size of 10mb, it is located at `~/.cache/iso_cache.txt`, if you run the app as ROOT it will be in the corresponding ROOT directory.
 
-5. Lists the mountpoins under `/mnt` without the iso extensions.
+5. Lists the mountpoins under `/mnt` without including the iso extensions.
 
 6. Exits the app.
