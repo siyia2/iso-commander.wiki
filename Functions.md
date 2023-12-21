@@ -2,7 +2,7 @@
 
 2. Unmounts ISOS based on a list  of `/mnt`.
 
-3. Conversion tools menu, divided between `bin2iso` and `mdf2iso`, `.bin` `.img` and `.mdf` files `under 10mb` are excluded from listings.
+3. Conversion tools menu, divided between `bin2iso` and `mdf2iso`, `.bin` `.img` and `.mdf` files under `10mb` are `excluded` from listings.
 
 4. Updates cache, cache file has a max size of 10mb, it is located at `~/.cache/iso_cache.txt`, if you run the app as ROOT it will be in the corresponding ROOT directory.
 
