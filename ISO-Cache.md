@@ -1,0 +1,1 @@
+ISO Cache file is stored in ~/.cache/iso_cache.txt.
