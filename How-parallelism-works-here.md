@@ -21,7 +21,7 @@ if (runningTasks >= maxThreads) {
 ...
 ```
 For file processing:
-```
+``
 ...
 
 // Detect and use the minimum of available threads and ISOs to ensure efficient parallelism; fallback is 2 threads
@@ -33,8 +33,8 @@ std::vector<std::thread> threads;
 threads.reserve(maxThreads);  // Reserve space for maxThreads threads
 
 // Use std::async to launch asynchronous tasks
-std::vector<std::future<void>> futures; // Vector to store std::future objects for each task
-futures.reserve(numThreads); // Reserve space for maxThreads threads
+std::vector<std::future<void>> futures;
+futures.reserve(numThreads);
 
 ...
-```
+``
