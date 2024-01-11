@@ -18,7 +18,6 @@ if (runningTasks >= maxThreads) {
     futures.clear();
     runningTasks = 0;  // Reset the count of running tasks
 }
-
 For file processing:
 
 // ...
