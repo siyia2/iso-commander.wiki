@@ -17,7 +17,7 @@ const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::th
             runningTasks = 0;  // Reset the count of running tasks
       }
 ...
-`
+}
 
 For file processing it works like this:
 
