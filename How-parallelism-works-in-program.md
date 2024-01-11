@@ -36,7 +36,7 @@ unsigned int numThreads = std::min(static_cast<unsigned int>(isoFiles.size()), m
 
 // Vector to store std::future objects for each task
 std::vector<std::thread> threads;
-threads.reserve(maxThreads);  // Reserve space for maxThreads threads
+threads.reserve(maxThreads);  // Reserve space in RAM for maxThreads threads
 
 // Use std::async to launch asynchronous tasks
 std::vector<std::future<void>> futures;
