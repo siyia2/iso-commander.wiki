@@ -4,7 +4,7 @@ For searching:
 const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::thread::hardware_concurrency() : 2;
 
 `// Increment the count of running tasks
- ++runningTasks;`
+ `++runningTasks;`
 
 // Check if the number of running tasks has reached the maximum allowed
 if (runningTasks >= maxThreads) {
