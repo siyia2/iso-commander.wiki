@@ -33,8 +33,8 @@ std::vector<std::thread> threads;
 threads.reserve(maxThreads);  // Reserve space for maxThreads threads
 
 // Use std::async to launch asynchronous tasks
-std::vector<std::future<void>> futures;
-futures.reserve(numThreads);
+std::vector<std::future<void>> futures; // Vector to store std::future objects for each task
+futures.reserve(numThreads); // Reserve space for maxThreads threads
 
 ...
 ```
