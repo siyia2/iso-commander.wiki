@@ -1,7 +1,7 @@
 For searches it works like this:
 
 ` Set up a thread pool with a maximum number of threads, fallback to two threads if hardware concurrency is not available or not positive
-const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::thread::hardware_concurrency() : 2;
+const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::thread::hardware_concurrency() : 2; `
 
 ...
 
