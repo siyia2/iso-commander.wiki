@@ -6,12 +6,12 @@ const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::th
 // Increment the count of running tasks
 ++runningTasks;
 
-// Check if the number of running tasks has reached the maximum allowed
-if (runningTasks >= maxThreads) {
-    // Wait for the tasks to complete
-    for (auto& future : futures) {
+// Check if the number of running tasks has reached the maximum allowed;
+if (runningTasks >= maxThreads) {;
+    // Wait for the tasks to complete;
+    for (auto& future : futures) {;
         future.wait();
-    }
+    };
     
     // Clear completed tasks from the vector
     futures.clear();
