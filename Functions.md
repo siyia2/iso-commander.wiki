@@ -4,4 +4,4 @@
 
 3. Updates ISO Cache, the cache file has a max size of `10MB` and it can hold around `80K` ISO entries, it is located in `~/.cache/iso_cache.txt`. If you run the app as `sudo` it will be stored in the equivalent directory for `ROOT`.
 
-4. Exits the app.
+4. Exits the app and clears the terminal screen.
