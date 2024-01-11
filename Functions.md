@@ -1,4 +1,4 @@
-1. ISO management it includes: selection and mount/unmount/deletion from generated ISO Cache, ISO files under `5MB` are `excluded` from listings.
+1. ISO management it includes: selection and mount/unmount/deletion from generated ISO Cache, files under `5MB` are `excluded` from listings.
 
 2. Conversion tools menu, divided between `bin2iso` and `mdf2iso`, `.bin` `.img` and `.mdf` files under `5MB` are `excluded` from listings.
 
