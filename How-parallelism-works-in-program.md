@@ -43,6 +43,7 @@ std::vector<std::future<void>> futures;
 futures.reserve(numThreads);
 
 // Launch tasks for each selected index
+
 ...
 
 // Wait for all asynchronous tasks to complete
