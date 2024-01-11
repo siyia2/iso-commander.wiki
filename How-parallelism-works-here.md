@@ -19,11 +19,13 @@ const std::size_t maxThreads = std::thread::hardware_concurrency() > 0 ? std::th
         }
 ...
 `
+
 For file processing it works like this:
-`
+
+
 ...
 
-Detect and use the minimum of available threads and ISOs to ensure efficient parallelism; fallback is 2 threads
+`Detect and use the minimum of available threads and ISOs to ensure efficient parallelism; fallback is 2 threads
     unsigned int maxThreads = std::thread::hardware_concurrency() > 0 ? std::thread::hardware_concurrency() : 2;
     unsigned int numThreads = std::min(static_cast<unsigned int>(isoFiles.size()), maxThreads);
 
