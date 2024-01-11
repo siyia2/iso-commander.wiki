@@ -29,8 +29,8 @@ For file processing:
 
 // Detect and use the minimum of available threads and ISOs to ensure efficient parallelism; fallback is 2 threads
 unsigned int maxThreads = std::thread::hardware_concurrency() > 0 ? std::thread::hardware_concurrency() : 2;
-unsigned int numThreads = std::min(static_cast<unsigned int>(isoFiles.size()), maxThreads); // the equivalent of isoFiles.size() is used in other processes
-
+// the equivalent of isoFiles.size() depending what the other processes do
+unsigned int numThreads = std::min(static_cast<unsigned int>(isoFiles.size()), maxThreads);
 // Vector to store std::future objects for each task
 std::vector<std::thread> threads;
 threads.reserve(maxThreads);  // Reserve space for maxThreads threads
