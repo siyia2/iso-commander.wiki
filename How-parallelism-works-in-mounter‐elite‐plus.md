@@ -104,9 +104,9 @@ threads.reserve(maxThreads);  // Reserve space in RAM for maxThreads threads
 std::vector<std::future<void>> futures;
 futures.reserve(numThreads);
 
-// Launch tasks for each selected index
+// Launch tasks asynchronously and enqueue them into the thread-pool
 
-...
+... 
 
 // Wait for all asynchronous tasks to complete
 for (auto& future : futures) {
