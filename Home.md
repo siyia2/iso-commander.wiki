@@ -1,6 +1,6 @@
 Some useful info...
 
-1. Manage ISO: mount/unmount/deletion/move/copy from generated ISO Cache, `.iso` files under `5MB` are `excluded` from listings.
+1. Manage ISO: mount/unmount/delete/move/copy from generated ISO cache, `.iso` files under `5MB` are `excluded` from cache.
 
 2. Convert2ISO is divided between `CCD2ISO` and `MDF2ISO`. `.bin` `.img` and `.mdf` files under `5MB` are `excluded` from listings.
 
