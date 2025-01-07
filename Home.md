@@ -2,7 +2,7 @@ Some useful info about the program's functions...
 
 1. ManageISO: mount/unmount/delete/move/copy from generated ISO cache, `.iso`.
 
-2. Convert2ISO: divided between `CCD2ISO` `MDF2ISO` and `NRG2ISO`, `.bin` `.img` `.mdf` and `.nrg`.
+2. Convert2ISO: divided between `CCD2ISO`, `MDF2ISO` and `NRG2ISO`, `.bin` `.img`, `.mdf` and `.nrg`.
 
 3. ImportISO: creates/updates ISO Cache, the cache file has a max size of `10MB` and it can hold around `100K` ISO entries, it is located under `~/.cache/iso_commander_cache.txt`. If app is run with `sudo` the cache file will be located under the corresponding `ROOT` directory.
 
