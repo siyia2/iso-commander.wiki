@@ -4,6 +4,6 @@ Some useful info about the program's functions...
 
 2. Convert2ISO: divided between `CCD2ISO`, `MDF2ISO` and `NRG2ISO`, `.bin` `.img`, `.mdf` and `.nrg`.
 
-3. ImportISO: creates/updates ISO Cache, the cache file has a max size of `5MB` and it can hold around `10K` ISO entries, it is located under `~/.cache/iso_commander_cache.txt`. If app is run with `sudo` the cache file will be located under the corresponding `ROOT` directory.
+3. ImportISO: creates/updates ISO Cache, the cache file has a max size of `1MB` and it can hold around `10K` ISO entries, it is located under `~/.cache/iso_commander_cache.txt`. If app is run with `sudo` the cache file will be located under the corresponding `ROOT` directory.
 
 4. Exit the app and clear terminal screen.
