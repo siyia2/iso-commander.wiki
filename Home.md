@@ -1,6 +1,6 @@
 Some useful info about the program's functions...
 
-1. ManageISO: mount/unmount/delete/move/copy from generated ISO cache, `.iso`.
+1. ManageISO: mount/unmount/delete/move/copy/write2usb from generated ISO cache, `.iso`.
 
 2. Convert2ISO: divided between `CCD2ISO`, `MDF2ISO` and `NRG2ISO`, `.bin` `.img`, `.mdf` and `.nrg`.
 
